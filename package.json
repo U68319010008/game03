@@ -1,0 +1,13 @@
+{
+  "name": "nexus-game",
+  "version": "1.0.0",
+  "description": "Nexus - Game Portal with Tic Tac Toe",
+  "main": "index.html",
+  "scripts": {
+    "dev": "open Index.html",
+    "build": "echo 'No build required for static site'"
+  },
+  "keywords": ["game", "tic-tac-toe", "nexus"],
+  "author": "",
+  "license": "MIT"
+}
